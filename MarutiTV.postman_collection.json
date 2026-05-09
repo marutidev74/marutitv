@@ -1,0 +1,101 @@
+{
+  "info": {
+    "name": "MarutiTV APIs",
+    "_postman_id": "12345678-abcd-efgh-ijkl-1234567890ab",
+    "description": "Collection for MarutiTV API endpoints",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "x-device-id", "value": "{{device_id}}" },
+          { "key": "x-platform", "value": "iOS" },
+          { "key": "x-domain", "value": "marutitv.com" }
+        ],
+        "url": "{{base_url}}auth/login"
+      }
+    },
+    {
+      "name": "Zoom SDK",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "Authorization", "value": "Bearer {{token}}" },
+          { "key": "x-device-id", "value": "{{device_id}}" },
+          { "key": "x-platform", "value": "iOS" },
+          { "key": "x-domain", "value": "marutitv.com" }
+        ],
+        "url": "{{base_url}}auth/zoom/sdk"
+      }
+    },
+    {
+      "name": "Token Valid",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "Authorization", "value": "Bearer {{token}}" },
+          { "key": "x-device-id", "value": "{{device_id}}" },
+          { "key": "x-platform", "value": "iOS" },
+          { "key": "x-domain", "value": "marutitv.com" }
+        ],
+        "url": "{{base_url}}auth/token/valid"
+      }
+    },
+    {
+      "name": "My Coin Info",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "Authorization", "value": "Bearer {{token}}" },
+          { "key": "x-device-id", "value": "{{device_id}}" },
+          { "key": "x-platform", "value": "iOS" },
+          { "key": "x-domain", "value": "marutitv.com" }
+        ],
+        "url": "{{base_url}}coins/my-coin-info"
+      }
+    },
+    {
+      "name": "Schedules",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "Authorization", "value": "Bearer {{token}}" },
+          { "key": "x-device-id", "value": "{{device_id}}" },
+          { "key": "x-platform", "value": "iOS" },
+          { "key": "x-domain", "value": "marutitv.com" }
+        ],
+        "url": "{{base_url}}schedules"
+      }
+    },
+    {
+      "name": "Sport Schedules",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "Authorization", "value": "Bearer {{token}}" },
+          { "key": "x-device-id", "value": "{{device_id}}" },
+          { "key": "x-platform", "value": "iOS" },
+          { "key": "x-domain", "value": "marutitv.com" }
+        ],
+        "url": "{{base_url}}sport-schedules"
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "https://marutitv.com/api/v1/"
+    },
+    {
+      "key": "token",
+      "value": ""
+    },
+    {
+      "key": "device_id",
+      "value": ""
+    }
+  ]
+}
